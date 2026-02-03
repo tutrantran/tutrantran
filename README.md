@@ -1,4 +1,6 @@
-## Hi, I'm Norah, nice to meet you! 👋
+## Hi, I'm Norah, nice to meet you! ![68747470733a2f2f656d6f6a69732e736c61636b6d6f6a69732e636f6d2f656d6f6a69732f696d616765732f313533363335313037352f343539342f626c6f622d776176652e676966](https://github.com/user-attachments/assets/96b42dda-d13a-429e-ba07-b3d0bcef879e)
+
+
 
 I'm a bilingual Project Manager based in New York City.
 
@@ -22,3 +24,5 @@ Reach me via: tutrantran25@gmail.com
 - I used to be a Barista for 3 years but I prefer tea than coffee
 - I love arts and craft
 - **Hobbies:** swimming, badminton, music
+
+Take a look at my pinned projects below! 👇
