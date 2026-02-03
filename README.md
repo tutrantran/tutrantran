@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi, I'm Norah, nice to meet you! 👋
 
-<!--
-**tutrantran/tutrantran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a bilingual Project Manager based in New York City.
 
-Here are some ideas to get you started:
+I’m currently working on my Master's Degree in Business Analytics at Mercy University and expecting to graduate in May, 2026.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Here are my experience highlights:
+- Ensured 100% audit compliance for global stakeholders
+- Technical Product Owner using SDLC + Jira Kanban → fast, stable releases (<3 min downtime)
+- Owned 7 digital products end-to-end (admin portals & public websites)
+- Led CMS migration (Sitecore → Sitefinity)
+- Translated business needs → clear requirements & technical specs
+- Bridged cross-functional teams (English ↔ Vietnamese)
+- Mentored teams on Agile practices & collaboration
+
+Reach me via: tutrantran25@gmail.com
+
+**Fun facts:**
+
+- I have two cats
+- I can sing and perform very well
+- I used to be a Barista for 3 years but I prefer tea than coffee
+- I love arts and craft
+- **Hobbies:** swimming, badminton, music
